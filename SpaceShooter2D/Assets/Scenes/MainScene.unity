@@ -671,6 +671,7 @@ MonoBehaviour:
   feedbackDuration: 0.15
   damageColor: {r: 1, g: 0, b: 0, a: 1}
   velocity: 3.5
+  swipeSensitivity: 2
 --- !u!95 &516932253
 Animator:
   serializedVersion: 7
@@ -862,7 +863,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.1792453, g: 0.1792453, b: 0.1792453, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -887,7 +888,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -967,7 +968,7 @@ Transform:
   m_GameObject: {fileID: 584562341}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.75179183, y: 6.2196593, z: -0.05803902}
+  m_LocalPosition: {x: 0.75179183, y: 8.1, z: -0.05803902}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

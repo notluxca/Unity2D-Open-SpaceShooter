@@ -4,13 +4,15 @@ using UnityEngine;
 public class PlayerController : Damageable
 {
     [SerializeField] private float velocity = 5f;
+    [SerializeField] private float swipeSensitivity = 1.0f;
 
     private Vector2 screenBounds;
     private float dirX;
     private float playerHalfWidth;
     private ShootController shootController;
-    public static Action PlayerDied;
+    private bool isSwiping; 
 
+    public static Action PlayerDied;
 
     protected override void Awake()
     {
@@ -39,7 +41,6 @@ public class PlayerController : Damageable
     {
         Vector3 nextPos = transform.position + new Vector3(dirX * velocity * Time.fixedDeltaTime, 0, 0);
 
-        // Checks if next position is out of bounds
         if (nextPos.x - playerHalfWidth < -screenBounds.x || nextPos.x + playerHalfWidth > screenBounds.x) return;
 
         transform.position = nextPos;
@@ -47,10 +48,28 @@ public class PlayerController : Damageable
 
     private void HandleInput()
     {
-        dirX = Input.GetAxisRaw("Horizontal");
-        if (Input.GetKeyDown(KeyCode.Space))
+        dirX = Input.acceleration.x;
+
+        if (Input.touchCount > 0)
         {
-            Shoot();
+            Touch touch = Input.GetTouch(0);
+
+            if (touch.phase == TouchPhase.Began)
+            {
+                isSwiping = false; 
+            }
+            else if (touch.phase == TouchPhase.Moved && Mathf.Abs(touch.deltaPosition.x) > swipeSensitivity)
+            {
+                isSwiping = true; 
+                dirX = Mathf.Sign(touch.deltaPosition.x);
+            }
+            else if (touch.phase == TouchPhase.Ended)
+            {
+                if (!isSwiping)
+                {
+                    Shoot();
+                }
+            }
         }
     }
 
@@ -61,19 +80,8 @@ public class PlayerController : Damageable
 
     protected override void Die()
     {
-        // custom death logic to player
         Debug.Log("Player Died");
         PlayerDied?.Invoke();
-
         base.Die();
     }
 }
-
-// ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-// ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣴⣿⣿⣿⣿⣿⣿⣿⣶⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀
-// ⠀⠀⠀⠀⠀⠀⠀⠀⢀⣶⣿⣿⡿⠛⠉⠉⠉⠛⢿⣿⣿⣷⣄⠀⠀⠀⠀⠀⠀⠀
-// ⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⠋⡀⠀⠀⠀⠀⠀⠀⠙⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀
-// ⠀⠀⣀⣰⣶⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣰⣰⣶⣿⣿⣿⣿⣿⣿⣷⣦⣤⣀
-// ⠉⠉⠉⠉⠈⠉⠛⣿⣿⡽⣏⠉   ⠉⠉⠉⠉⣽⣿⠛⠉⠉⠉⠉⠉⠉⠉⠁
-// ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣷⣦⣄⣀⣠⣴⣾⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀
-// ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠿⠿⠿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀notluxca.github.io/
