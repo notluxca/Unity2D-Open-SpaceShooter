@@ -1,0 +1,23 @@
+# ninja log v5
+370	27249	8030187868510494	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	e07c86d1a2099c3
+199	27314	8030187868795496	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	79e04143bd66d957
+59	27360	8030187869660673	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e16dde08b6cf6d9a
+87	27623	8030187872675524	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	93da1a327e0e3902
+109	28183	8030187878471777	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	da4a225b550054a9
+15	28320	8030187879839642	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1416ab7a066781fe
+27360	29215	8030187888843635	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	b91db272332fdc36
+29216	29764	8030187893743527	D:/Unity/Unity2D-Open-SpaceShooter/SpaceShooter2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/51m3n5q4/obj/arm64-v8a/libswappywrapper.so	15831315f7754220
+27327	30723	8030187903903947	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	560f2857a3d424dc
+27267	31749	8030187914093091	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	637fda45ed2d73b
+31750	32104	8030187917362463	D:/Unity/Unity2D-Open-SpaceShooter/SpaceShooter2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/51m3n5q4/obj/arm64-v8a/libgame.so	a03e6916f5864d97
+332	14929	8030193027082115	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	79e04143bd66d957
+287	15596	8030193038136137	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	93da1a327e0e3902
+441	16287	8030193044706996	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	e07c86d1a2099c3
+226	17580	8030193055814178	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e16dde08b6cf6d9a
+354	17873	8030193056967221	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	da4a225b550054a9
+16291	19433	8030193069964081	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	b91db272332fdc36
+309	19741	8030193075128845	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1416ab7a066781fe
+19434	23355	8030193109621558	D:/Unity/Unity2D-Open-SpaceShooter/SpaceShooter2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/51m3n5q4/obj/arm64-v8a/libswappywrapper.so	15831315f7754220
+15597	28799	8030193170388440	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	560f2857a3d424dc
+14930	29188	8030193174283534	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	637fda45ed2d73b
+29189	29924	8030193182314264	D:/Unity/Unity2D-Open-SpaceShooter/SpaceShooter2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/51m3n5q4/obj/arm64-v8a/libgame.so	a03e6916f5864d97
